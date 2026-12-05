@@ -1,0 +1,9 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Unreferenced local scratch / empty files
+tes.html
+*.zip
